@@ -1,0 +1,59 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Fashionable person in modern urban clothing",
+      "imageUrl": "https://picsum.photos/seed/stylepulse-hero/800/600",
+      "imageHint": "fashion urban"
+    },
+    {
+      "id": "shirt-1",
+      "description": "Classic white linen shirt",
+      "imageUrl": "https://picsum.photos/seed/shirt1/600/800",
+      "imageHint": "white shirt"
+    },
+    {
+      "id": "pant-1",
+      "description": "Modern slim-fit trousers",
+      "imageUrl": "https://picsum.photos/seed/pant1/600/800",
+      "imageHint": "slim trousers"
+    },
+    {
+      "id": "dress-1",
+      "description": "Elegant evening dress",
+      "imageUrl": "https://picsum.photos/seed/dress1/600/800",
+      "imageHint": "evening dress"
+    },
+    {
+      "id": "jacket-1",
+      "description": "Premium leather jacket",
+      "imageUrl": "https://picsum.photos/seed/jacket1/600/800",
+      "imageHint": "leather jacket"
+    },
+    {
+      "id": "cat-shirts",
+      "description": "Shirts category thumbnail",
+      "imageUrl": "https://picsum.photos/seed/cat-shirts/400/400",
+      "imageHint": "shirts collection"
+    },
+    {
+      "id": "cat-pants",
+      "description": "Pants category thumbnail",
+      "imageUrl": "https://picsum.photos/seed/cat-pants/400/400",
+      "imageHint": "pants collection"
+    },
+    {
+      "id": "cat-dresses",
+      "description": "Dresses category thumbnail",
+      "imageUrl": "https://picsum.photos/seed/cat-dresses/400/400",
+      "imageHint": "dresses collection"
+    },
+    {
+      "id": "cat-jackets",
+      "description": "Jackets category thumbnail",
+      "imageUrl": "https://picsum.photos/seed/cat-jackets/400/400",
+      "imageHint": "jackets collection"
+    }
+  ]
+}
